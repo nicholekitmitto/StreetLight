@@ -3,7 +3,7 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 
 
 // export const [isLoggedIn, setIsLoggedIn] = useState<boolean>(false);
-export const isLoggedIn = false;
+export const isLoggedIn = true;
 
 export default function RootLayout() {
   return (
