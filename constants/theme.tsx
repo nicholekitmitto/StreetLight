@@ -1,6 +1,6 @@
 export const Colors = {
     // primary: "#3D5AFE",
-    primary: "636B2F",
+    primary: "#636B2F",
     secondary: "#FF5252",
     background: "#F0F3FF",
     surface: "#DEE6FF",
@@ -26,3 +26,15 @@ export const Radius = {
     md: 8,
     lg: 16,
 };
+
+export const globalStyles = {
+    title: { fontSize: 22, marginBottom: 16, fontWeight: "600" },
+    input: {
+        borderWidth: 1,
+        borderColor: "#ccc",
+        borderRadius: 8,
+        padding: 10,
+        marginBottom: 12,
+    },
+    error: { color: "red", marginBottom: 8 },
+}

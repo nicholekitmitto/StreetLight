@@ -1,12 +1,13 @@
 import { Colors, Radius, Spacing } from "@/constants/theme";
+import { ReactNode } from "react";
 import { Text, Pressable, StyleSheet } from "react-native";
 
 export interface ButtonProps {
-    text: string,
-    onPress: () => void
+    onPress: () => void,
+    children?: ReactNode;
 }
 
-export default function Button({ text, onPress }: ButtonProps) {
+export default function Button({ onPress, children }: ButtonProps) {
     return (
         <Pressable
             hitSlop={{
@@ -18,7 +19,7 @@ export default function Button({ text, onPress }: ButtonProps) {
             style={[styles.buttonPrimary]}
             onPress={onPress}
         >
-            <Text>{text}</Text>
+            <Text>{children}</Text>
         </Pressable>
     )
 }
@@ -31,7 +32,6 @@ const styles = StyleSheet.create({
         color: "#FFF",
         justifyContent: "center",
         borderRadius: Radius.sm,
-        paddingVertical: Spacing.md,
         paddingHorizontal: Spacing.md,
         alignItems: "center",
         marginVertical: Spacing.sm,
